@@ -1,0 +1,25 @@
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+}
+
+.container {
+    width: 600px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.role {
+    text-align: center;
+    color: gray;
+}
+
+h2 {
+    margin-top: 20px;
+}
